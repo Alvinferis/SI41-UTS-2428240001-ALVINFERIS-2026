@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+.hero-section {
+  background-color: #f8d7da;
+}
+
+.hero-img {
+  max-width: 350px;
+}
+
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.footer {
+  background: linear-gradient(to right, #000000, #333333);
+}
+
+.btn-pink{
+    background-color: #f8a5c2;
+    color: white;
+}
+
+
